@@ -1,0 +1,11 @@
+{
+  "name": "CatOS Installer",
+  "version": "1.0.1",
+  "description": "An installer for CatOS",
+  "author": "LeonMMcoset",
+  "license": "MIT",
+  "dependencies": {},
+  "files": [
+    "catos.lua"
+  ]
+}
