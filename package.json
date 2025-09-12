@@ -3,6 +3,7 @@
   "version": "1.0.1",
   "description": "An installer for CatOS",
   "author": "LeonMMcoset",
+  "type": "app",
   "license": "MIT",
   "dependencies": {},
   "files": [
